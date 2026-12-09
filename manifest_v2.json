@@ -52,6 +52,10 @@
       "en": {
         "name": "SPLIT SCRIPT",
         "description": "SPLIT SCRIPT — split digits, two-color text\n\nLetting time get \"cut open\" hhh, a rather strange experiment\n\nDigits (half shown) and Chinese numerals read together in a staggered layout, with crisp color boundaries, a bit of a poster feel\n\nReference: inspired by a bbb poster\n\n\nCurrently supports Xiaomi Smart Band 10 / 11 (incl. NFC)\nFollow me on Xiaohongshu (RedNote) @叫我Brin就好."
+      },
+      "ja": {
+        "name": "SPLIT SCRIPT",
+        "description": "SPLIT SCRIPT — 切られた数字、2色の文字\n\n時間を「切って」みました hhh、ちょっと変わった試みです\n\n数字（半分だけ表示）と漢数字を互い違いに組み合わせて読ませ、色をすっきりと塗り分けています。少しポスターっぽい雰囲気です\n\nReference：bbb のポスターから着想を得ました\n\n\n現在 Xiaomi Smart Band 10 / 11（NFC版含む）に対応しています\n小紅書（RedNote）で @叫我Brin就好 をフォローしていただけるとうれしいです。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
